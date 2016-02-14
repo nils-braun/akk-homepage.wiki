@@ -19,11 +19,11 @@
 * Link with data files
 * Download of playlists
 
-# Bugfixing - Milestone 3
+# Bugfixing - Milestone 4
 
 * First sunday setup with new features
 
-# Optional Features - Milestone 4
+# Optional Features - Milestone 5
 
 * Public-Interface with rating of songs
 * Admin-Area for user management
